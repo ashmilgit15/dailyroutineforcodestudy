@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Ashmil – Roadmap, Routine & Goals</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/styles.css">
+	<meta name="theme-color" content="#0f172a">
+</head>
+<body>
+    <header class="site-header">
+		<div class="container header-inner">
+			<div class="brand">
+				<div class="logo" aria-hidden="true">A</div>
+				<div class="brand-text">
+					<h1 id="brandName">Ashmil</h1>
+					<p class="subtitle">Coding + AI Roadmap • Gym • Discipline</p>
+				</div>
+			</div>
+            <button class="btn ghost nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">☰</button>
+            <nav class="nav" id="primaryNav" aria-label="Primary">
+                <a class="nav-link" href="#welcomeTitle">Home</a>
+                <a class="nav-link" href="#roadmap">Roadmap</a>
+                <a class="nav-link" href="#routine">Routine</a>
+                <a class="nav-link" href="#phases">Phases</a>
+                <a class="nav-link" href="#questions">Personalize</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn ghost" id="toggleTheme" aria-label="Toggle dark mode">🌓</button>
+            </div>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero container" aria-labelledby="welcomeTitle">
+			<div class="hero-content">
+				<h2 id="welcomeTitle">Let’s build your next 6-year journey</h2>
+				<p>Modern, responsive roadmap preview with a flow that keeps you consistent.</p>
+				<div class="hero-cta">
+					<button class="btn primary" id="startQuestions">Personalize</button>
+					<a class="btn link" href="#roadmap">See roadmap</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="questions container" id="questions" aria-live="polite" aria-labelledby="qTitle" hidden>
+			<h3 id="qTitle">Quick setup</h3>
+			<form id="qForm" class="q-form">
+				<div class="q-step" data-step="1">
+					<label class="q-label" for="name">What should I call you?</label>
+					<input id="name" name="name" type="text" placeholder="Ashmil" autocomplete="name" required>
+				</div>
+				<div class="q-step" data-step="2" hidden>
+					<label class="q-label" for="goal">What’s your top focus for the next 3 months?</label>
+					<select id="goal" name="goal" required>
+						<option value="" disabled selected>Select one</option>
+						<option>Master Python basics</option>
+						<option>Build 3 AI mini-projects</option>
+						<option>Daily gym habit</option>
+						<option>Consistency & Pomodoro</option>
+					</select>
+				</div>
+				<div class="q-step" data-step="3" hidden>
+					<label class="q-label" for="gymTime">Preferred gym time?</label>
+					<select id="gymTime" name="gymTime" required>
+						<option value="" disabled selected>Select one</option>
+						<option>Morning</option>
+						<option>Afternoon</option>
+						<option>Evening</option>
+					</select>
+				</div>
+				<div class="q-actions">
+					<button type="button" class="btn ghost" id="prevStep" disabled>Back</button>
+					<button type="submit" class="btn primary" id="nextStep">Next</button>
+				</div>
+			</form>
+		</section>
+
+		<section id="roadmap" class="container roadmap" aria-labelledby="roadmapTitle">
+			<div class="section-header">
+				<h3 id="roadmapTitle">Roadmap</h3>
+				<p class="muted">Short-term to long-term plan with focus on coding, AI, and health.</p>
+			</div>
+
+			<div class="grid cards">
+				<article class="card">
+					<h4>1️⃣ Short-Term (0–12 months)</h4>
+					<ul>
+						<li><strong>Goals</strong>: Strengthen coding & AI basics; start projects; gym habit; consistency</li>
+						<li><strong>Python & AI</strong>: Python DS/OOP; NumPy, Pandas, Matplotlib; ML with Scikit-learn; intro DL</li>
+						<li><strong>Projects</strong>: Spam classifier, number recognizer, chatbot</li>
+						<li><strong>Flow</strong>: Build-first; use tutorials only when stuck; gamify streaks</li>
+						<li><strong>Health</strong>: Mon–Fri gym; cardio + strength; track progress</li>
+						<li><strong>Discipline</strong>: Pomodoro 25/5; no scrolling before coding</li>
+					</ul>
+				</article>
+
+				<article class="card">
+					<h4>2️⃣ Medium-Term (1–3 years)</h4>
+					<ul>
+						<li><strong>Goals</strong>: Practical AI experience; showcaseable projects; networking; health</li>
+						<li><strong>Projects</strong>: Image recognition, recommendation, game AI, web AI apps</li>
+						<li><strong>Portfolio</strong>: GitHub + personal site</li>
+						<li><strong>Competitions</strong>: Kaggle; practice DSA on LeetCode/HackerRank</li>
+						<li><strong>Networking</strong>: LinkedIn posts; join AI communities</li>
+						<li><strong>Fitness</strong>: Consistent gym; track calories; optional weekend cardio</li>
+					</ul>
+				</article>
+
+				<article class="card">
+					<h4>3️⃣ Long-Term (3–6 years)</h4>
+					<ul>
+						<li><strong>Goals</strong>: Top companies; side income; health & freedom</li>
+						<li><strong>Skills</strong>: Deep Learning, NLP, CV; internships; open-source</li>
+						<li><strong>Brand</strong>: Build products; share knowledge via YouTube/blogs</li>
+						<li><strong>Finance</strong>: Save & invest; side projects/startup</li>
+						<li><strong>Health</strong>: Gym 5x/week; balanced diet; sleep & recovery</li>
+					</ul>
+				</article>
+			</div>
+		</section>
+
+		<section class="container routine" id="routine" aria-labelledby="routineTitle">
+			<div class="section-header">
+				<h3 id="routineTitle">Daily + Weekly Routine</h3>
+				<p class="muted">Designed for school days and deep-focus Saturdays.</p>
+			</div>
+
+			<div class="grid split">
+				<article class="card">
+					<h4>Mon–Fri (School Days)</h4>
+					<ul class="timeline">
+						<li><span>6:45</span> Wake + stretch</li>
+						<li><span>7:30–4:45</span> School focus</li>
+						<li><span>5:00–5:45</span> Gym: cardio + strength</li>
+						<li><span>6:00–7:00</span> Coding/AI: small projects</li>
+						<li><span>7:00–7:30</span> Dinner/break</li>
+						<li><span>7:30–8:00</span> Homework if needed</li>
+						<li><span>8:00–8:30</span> Fun/Gaming (reward)</li>
+						<li><span>8:30–9:30</span> Optional coding/project work</li>
+						<li><span>9:30–10:30</span> Wind down</li>
+						<li><span>10:45–11:00</span> Sleep</li>
+					</ul>
+				</article>
+				<article class="card">
+					<h4>Saturday (Deep Focus)</h4>
+					<ul class="timeline">
+						<li><span>7:30</span> Wake + stretch</li>
+						<li><span>8:00–12:00</span> AI/Coding projects (flow)</li>
+						<li><span>12:00–1:00</span> Lunch + break</li>
+						<li><span>1:00–4:00</span> ML/Deep learning projects</li>
+						<li><span>4:00–5:00</span> Gym/outdoor (optional)</li>
+						<li><span>5:00–6:00</span> Free/gaming</li>
+						<li><span>6:00–7:00</span> Personal projects</li>
+						<li><span>7:00–10:00</span> Dinner + relax + hobbies</li>
+						<li><span>10:45–11:00</span> Sleep</li>
+					</ul>
+				</article>
+			</div>
+		</section>
+
+        <section class="container phases" id="phases" aria-labelledby="phasesTitle">
+            <div class="section-header">
+                <h3 id="phasesTitle">Phases + Today</h3>
+                <p class="muted">Auto-generates a daily checklist from your current phase.</p>
+            </div>
+
+            <div class="coach qbar" role="status" aria-live="polite">
+                <span id="coachLine">What’s one thing you’ll finish in the next 25 minutes?</span>
+            </div>
+
+            <div class="card phase-controls">
+                <div class="controls-grid">
+                    <label>
+                        <span class="q-label">Phase start date</span>
+                        <input type="date" id="phaseStart" />
+                    </label>
+                    <label>
+                        <span class="q-label">Override phase (optional)</span>
+                        <select id="phaseOverride">
+                            <option value="">Auto (by weeks)</option>
+                            <option value="1">Phase 1 – Python Mastery (Weeks 1–8)</option>
+                            <option value="2">Phase 2 – AI Basics (Weeks 9–16)</option>
+                            <option value="3">Phase 3 – Deep Learning (Weeks 17–32)</option>
+                            <option value="4">Phase 4 – Portfolio & Brand (Weeks 33–52)</option>
+                        </select>
+                    </label>
+                    <div class="phase-meta">
+                        <div><strong>Week:</strong> <span id="weekNumber">—</span></div>
+                        <div><strong>Phase:</strong> <span id="phaseLabel">Auto</span></div>
+                        <div class="streak">
+                            <strong>Streak:</strong> <span id="streakCount">0</span> 🔥
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid split">
+                <article class="card">
+                    <h4>Today’s Checklist</h4>
+                    <ul class="checklist" id="todayChecklist"></ul>
+                    <div class="today-actions">
+                        <button class="btn secondary" id="doneToday">Done for today</button>
+                        <span class="muted" id="todayStatus" role="status"></span>
+                    </div>
+                </article>
+                <article class="card">
+                    <h4>Phase Overview</h4>
+                    <div class="phase-overview" id="phaseOverview"></div>
+                </article>
+            </div>
+        </section>
+
+		<section class="container cta" aria-labelledby="ctaTitle">
+			<div class="cta-card">
+				<h3 id="ctaTitle">Stay consistent</h3>
+				<p>Use Pomodoro, avoid doom-scrolling, and reward yourself after focused work.</p>
+				<div class="hero-cta">
+					<a class="btn secondary" href="#questions">Personalize now</a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<p class="muted">Built for Ashmil • <span id="year"></span></p>
+		</div>
+	</footer>
+
+	<script src="assets/script.js"></script>
+</body>
+</html>
+
